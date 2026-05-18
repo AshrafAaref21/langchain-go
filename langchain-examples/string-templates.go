@@ -1,0 +1,3 @@
+package langchainexamples
+
+func StringPromptTemplates() {}
